@@ -62,3 +62,16 @@ This project is intentionally simplified (e.g., fixed salt for KDF, limited erro
 
 Do not deploy this on production systems.
 
+Available Commands:
+dir or ls - List directory contents
+
+cd <directory> - Change directory
+
+ipconfig or ifconfig - Network information
+
+whoami - Current user
+
+pwd or cd - Current directory
+
+exit or quit - Close connection
+
